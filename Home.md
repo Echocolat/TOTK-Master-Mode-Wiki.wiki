@@ -2,6 +2,27 @@
 
 # Tears of the Kingdom Master Mode
 
+## Introduction
+
+The Master Mode mod for Tears of the Kingdom is an mod project aiming to introduce much needed difficulty in Tears of the Kingdom, in what I hope is a fun way. It is not currently available, but it should release before the start of the 2nd semester of 2024. I consider Breath of the Wild's master mode relatively lazy as a way to increase difficulty and tried to make it better. Introducing new enemies, mini bosses, weapons, materials with custom compendium entries and adding optional gameplay changes and health regeneration, I hope you'll like this mod!
+
+## Gameplay changes
+
+### Included by default
+* [True Damage Display](https://gamebanana.com/mods/478039) is implemented by default. It removes the weird damage multipliers two handed weapons and spears possess because I can't stand this decision from Nintendo and find it unjustified and unbalanced. 
+* Elemental fruits thrown by Bokoblins create elemental gems' AOE (dealing 80 flat damage).
+* [More Armor/Materials/Device slots mod](https://gamebanana.com/mods/476011) is implemented by default. Especially materials are important, as the vanilla maximum amount of material slots is 255. Master Mode materials would make that limit reached (and by far) that's why I removed it. Armor and Device slots are for practicality and/or mod compatibility. The amount of meal slots however has been halved.
+* One of the BotW's core features was the rank up of all scalable enemies. That is included in this Master Mode as well. Considering some Compendium entries couldn't be retrieved if ALL scalable enemies were scaling of one rank, we decided to leave one "base" variant on the map for each scalable enemy. This affects Bokoblins, Moblins, Lizalfos, Lynels, Horriblins, Boss Bokoblins, Soldier Constructs and Captain Constructs.
+
+### Toggleable options
+* Gloom damage multiplier went from 0.3 to 0.8 (from vanilla). This means that all gloom attacks from enemies will inflict 0.8x the damage converted in gloomed hearts instead of the usual 0.3x. This makes the Depths and some of the Master Mode's exclusive enemies more terrifying and forces the player to be cautious.
+* Gloomed hearts do not regenerate on their own, even on the surface or close to activated lightroots. The only ways of regenerating them is by eating Warding meals, or activating a lightroot/finishing a shrine for the first time. This makes the Depths and some of the Master Mode's exclusive enemies more terrifying and forces the player to be cautious.
+* Almost all of Link's attacks do little to no knockback, and will not interrupt most of enemies' actions. This is to prevent the player to keep swinging their attacks without the fear of the enemy attacking in the same time, and will avoid the use and abuse of the stunlocking mechanic.
+* Charged attacks use twice more stamina, and the Two handed weapon charged attack damage is halved. This is to avoid the abuse of the "spin to win" attack.
+* Hitting a Lynel on its back will deal 0.6x the damage for Two-handed weapons and 0.8x the damage for One-handed weapons. This is made so that all weapon types can shine on the back of a Lynel because the number of hits you can deal is unrelated to the weapon type (so Two-handed weapons can do more damage in vanilla TOTK)
+* You can only have one of each roasted/chilled/boiled material stacked, and you also cannot eat raw materials. This is made so that the player can't spam raw cheap materials when on the verge of dying.
+* Two-handed weapon, One-handed weapon and spear flurry rushes can now only deal 2, 3 and 4 hits respectively. This is made so that the player can't abuse the Flurry rush, a very powerful move that is easy to get.
+
 ## Credits
 
 ### Lead developer
