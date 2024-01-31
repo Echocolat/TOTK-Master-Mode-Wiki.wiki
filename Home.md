@@ -9,8 +9,7 @@
 
 ### Models, textures, concept art
 * [Asalazar](https://gamebanana.com/members/1935258)
-* [Eaglerider70](https://gamebanana.com/members/2898183)
-* [MaxLastBreath](https://gamebanana.com/members/2745192)
+* [MaxLastBreath](https://gamebanana.com/members/2745192) (also made the Health regen option!)
 * [MintLightning](https://gamebanana.com/members/2153930)
 * [TheRicoLicious](https://gamebanana.com/members/2121006)
 * [The5thTear](https://gamebanana.com/members/2858090)
