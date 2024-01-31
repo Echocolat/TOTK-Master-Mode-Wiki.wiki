@@ -29,9 +29,10 @@
 * Echocolat
 * [Kitsen](https://gamebanana.com/members/1708955)
 * Bread Mann
+* [Godzilaa4](https://gamebanana.com/members/2937126)
 
 ### Testing
-* [Godzilaa4](https://gamebanana.com/members/2937126)
+* Godzilaa4
 * Echocolat
 * The5thTear
 
