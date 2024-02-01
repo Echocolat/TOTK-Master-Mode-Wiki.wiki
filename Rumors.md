@@ -8,6 +8,10 @@ Rumors say an ancient item reeking the rage of the Demon King lies somewhere in 
 
 It is said that when he was not using his splendid black stallion, the Demon King used to mount a gigantic dragon-like creature to terrorize Hyrule's inhabitants. Rumors say that it is the common ancestor to all the other dragon-like creatures of this world, and that its elemental abilities could rival or even outshine the three great Dragons' powers. An immense threat that would have been reborn recently and may threaten recently found peace in the kingdom.
 
+# Rumor: Experimental Zonai Build
+
+It is said that the Zonai had managed to accumulate an insane amount of power in the body of a single Construct that was able of incredible physical feats, but the project was apparently discontinued due to an erratic behavior and instability. Thought to be lost, rumors say the Demon King's army found its remnants and that the Demon King himself shoved down his power inside the forbidden project in order to create a very dangerous gloom-corrupted Construct at his orders.
+
 # Rumor: Demon King's lieutenants
 
 It is said that during the Demon King short reign era, he was helped by terrifying beasts leading the battles, each one being the embodiment and the peak of his minions' species. Six in number, they helped him terrorizing and pillaging Hyrule, and rumors say that they still live in Hyrule, although in a dormant state, weakened and not at their peak form. However, they would stay formidable and dangerous foes, so powerful that the few brave souls who dared to try to defeat them never returned. 
