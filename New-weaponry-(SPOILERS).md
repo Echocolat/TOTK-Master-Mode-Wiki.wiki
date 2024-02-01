@@ -149,7 +149,7 @@ _"A Zonai bow that draws power from the gloom it has been corrupted with. It's s
 _"This fiery sword absorbs its wielder's life, a mere cost for its tremendous power and its ability to ignite its targets. Said to be one of the Demon King's weapons."_
 
 * Damage: 52
-* Abilities: Infinite fire power, Gloom Toll, Sharp
+* Abilities: No cooldown fire power, Gloom Toll, Sharp
 * Durability: 35 (_10 fuse durability_)
 
 ## Two handed weapon
@@ -159,7 +159,7 @@ _"This fiery sword absorbs its wielder's life, a mere cost for its tremendous po
 _"An icy stick that absorbs its wielder's life, a mere cost for its terrifying strength and its ability to freeze its targets. Said to be one of the Demon King's weapons."_
 
 * Damage: 68
-* Abilities: Infinite ice power, Gloom Toll, Blunt, Shattering
+* Abilities: No cool down ice power, Gloom Toll, Blunt, Shattering
 * Durability: 30 (_10 fuse durability_)
 
 ## Spear
@@ -169,7 +169,7 @@ _"An icy stick that absorbs its wielder's life, a mere cost for its terrifying s
 _"A powerful spear that sucks its wielder's life, a mere cost for its piercing power and its ability to electrify its targets. Said to be one of the Demon King's weapons."_
 
 * Damage: 45
-* Abilities: Infinite electric power, Gloom Toll
+* Abilities: No cool down electric power, Gloom Toll
 * Durability: 40 (_10 fuse durability_)
 
 
