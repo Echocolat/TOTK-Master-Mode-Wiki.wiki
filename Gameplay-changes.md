@@ -1,4 +1,4 @@
-## Gameplay changes
+## Changes to existing gameplay
 
 ### Included by default
 * [True Damage Display](https://gamebanana.com/mods/478039) is implemented by default. It removes the weird damage multipliers two handed weapons and spears possess because I can't stand this decision from Nintendo and find it unjustified and unbalanced. 
