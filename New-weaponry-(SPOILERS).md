@@ -1,3 +1,5 @@
+The following is a list of new weaponry introduced with Master Mode, not counting weapons uniquely tied to unique enemies. **Spoilers ahead!**
+
 # Introduction
 
 The weapons used by Lynels in Tears of the Kingdom are rather underwhelming. It would seem like Nintendo was forced by some mysterious invisible force to give Lynels soldier's, knight's, or royal weapons instead of reintroducing Breath of the Wild's Lynel weapons. We decided to bring them back in our Master Mode to make Lynel fights even more unique. They all have the rather unique property of being Shield-Weapons, meaning that when you don't use a shield, they act as a shield themselves (without the need of fusing a shield to them). All Lynels and Blue-Maned Lynels will wield tier 1 Lynel weapons, all White-Maned Lynels will use tier 2 Lynel weapons (Mighty Lynel weapons), and all Silver Lynels and Golden Lynels will use tier 3 Lynel weapons (Savage Lynel weapons).
