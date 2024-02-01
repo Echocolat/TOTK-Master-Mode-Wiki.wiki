@@ -117,6 +117,25 @@ _"A grizzly-looking horn able to split solid bedrock. Attach it to a weapon to i
 * Added time when cooked: 4:00
 * Sell price: 300 rupees
 
+## Golden Boss Bokoblin
+`Enemy_Bokoblin_Boss_Gold`
+
+_"The mightiest of all Boss Bokoblins, feared even by lower ranks of the Demon King's army. Unparalleled evil power courses through their sharp but graceful horns, granting them ferocious strength, impenetrable defense, and a deftness that betrays their size. Only the most elite minions dare to march in their shadow so their coordinated attacks are devastating."_
+
+* Health: 4,000
+* Damage: 76 (96 with a melee weapon)
+* Drops: Golden Boss Bokoblin Horn, Boss Bokoblin Fang, Boss Bokoblin Guts
+
+### Golden Boss Bokoblin Horn
+`Item_Enemy_905`
+
+_"A crown-shaped horn with a band signifying the owner's power. Attach it to a weapon to incredibly increase attack power, or cook it with a critter to make an elixir."_
+
+* Fuse damage: 70
+* Fuse ability: Sharp, tree cutting
+* Added time when cooked: 5:00
+* Sell price: 400 rupees
+
 
 
 
