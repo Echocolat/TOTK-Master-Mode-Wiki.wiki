@@ -26,7 +26,7 @@ _"???"_
 _"A massive, fire-imbued horn of a Demon Lord Gleeok. Its burning power outclasses even the great dragon Dinraal. Attach it to a weapon to vastly increase its attack power."_
 
 * Fuse damage: 100
-* Fuse ability: Infinite fire power, Rod-like behavior
+* Fuse ability: No cooldown fire power, Rod-like behavior
 * Sell price: 1,000 rupees
 
 ### Freezing Demonic Gleeok Horn
@@ -35,7 +35,7 @@ _"A massive, fire-imbued horn of a Demon Lord Gleeok. Its burning power outclass
 _"A massive, ice-imbued horn of a Demon Lord Gleeok. Its freezing power outclasses even the great dragon Naydra. Attach it to a weapon to vastly increase its attack power."_
 
 * Fuse damage: 100
-* Fuse ability: Infinite ice power, Rod-like behavior
+* Fuse ability: No cooldown ice power, Rod-like behavior
 * Sell price: 1,000 rupees
 
 ### Shocking Demonic Gleeok Horn
@@ -44,7 +44,7 @@ _"A massive, ice-imbued horn of a Demon Lord Gleeok. Its freezing power outclass
 _"A massive, lightning-imbued horn of a Demon Lord Gleeok. Its shocking power outclasses even the great dragon Farosh. Attach it to a weapon to vastly increase its attack power."_
 
 * Fuse damage: 100
-* Fuse ability: Infinite electric power, Rod-like behavior
+* Fuse ability: No cooldown electric power, Rod-like behavior
 * Sell price: 1,000 rupees
 
 ## Seized Flux Construct
