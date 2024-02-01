@@ -15,5 +15,72 @@ _"This rare species of Bokoblin is a nuisance no more. They have been imbued wit
 _"A brutal, five-pronged horn from the toughest variety of Bokoblin. Attach it to a weapon to incredibly increase attack power, or cook it with a critter to make an elixir."_
 
 * Fuse damage: 52
+* Fuse ability: Sharp
 * Added time when cooked: 2:00
 * Sell price: 175 rupees
+
+## Golden Moblin
+
+_"It's said that Golden Moblins were once Silver Moblins struck by evil bolts of lightning, and now possess the greatest power of all the Moblins and resilliance against elemental attacks. These hulking brutes command the battlefield with their ceaceless aggression and surprising speed. The crushing horn atop their heads could strike down even a well-armored warrior in a single blow."_
+
+* Health: 2,880
+* Damage: 64 (92 with a melee weapon)
+* Drops: Golden Moblin Horn, Moblin Fang, Moblin Guts, Diamond, Ruby, Sapphire, Topaz
+
+### Golden Moblin Horn
+
+_"A shining barbed horn, hard enough to crush just about anything. Attach it to a weapon to incredibly increase its attack power, or cook it with a critter to make an elixir."_
+
+* Fuse damage: 57
+* Fuse ability: Blunt, Shattering
+* Added time when cooked: 2:30
+* Sell price: 200 rupees
+
+## Golden Lizalfos
+
+_"These Lizalfos have been gilded by evil lightning to become the mightiest of all Lizalfos. Their golden scales protect them from elemental magic without diminishing their ability to blend into any environment. With agility and cunning far greater than their ilk, these relentless foes will chase down and skewer prey on their bladed horns."_
+
+* Health: 2,260
+* Damage: 60 (86 with a melee weapon)
+* Drops: Golden Lizalfos Horn, Golden Lizalfos Tail, Lizalfos Talon, Diamond, Ruby, Sapphire, Topaz
+
+### Golden Lizalfos Horn
+
+_"A sleek horn sharp enough to cleave a waterfall. Attach it to a weapon to incredibly increase its attack power, or cook it with a critter to make an elixir."_
+
+* Fuse damage: 60
+* Fuse ability: Sharp
+* Added time when cooked: 3:00
+* Sell price: 250 rupees
+
+### Golden Lizalfos Tail
+
+_"A tail covered with shimmering golden scales that reflect one's strength. Fuse it with a weapon to add a lashing, whiplike quality to attacks."_
+
+* Fuse damage: 49
+* Fuse ability: Whip-like attacks
+* Added time when cooked: 5:20 (+60% chances of critical)
+* Sell price: 150 rupees
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
