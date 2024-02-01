@@ -87,6 +87,55 @@ _"Silver-haired Lynels favor this brutal spear. Its axe-like spearhead and excep
 * Abilities: Shield-Weapon
 * Durability: 35 (_10 fuse durability_)
 
+# Seized Construct weaponry
+
+## Seized Construct Sword
+`Weapon_Sword_200`
+
+_"A powerful sword used by Zonai, corrupted by Demon King's power. Gloom pulses through the circuits in the weapon's hilt, releasing its uncontrollable power."_
+
+* Damage: 30
+* Abilities: Zonai Damage Up (+25)
+* Durability: 54 (_25 fuse durability_)
+
+## Seized Construct Longsword
+`Weapon_Lsword_200`
+
+_"A powerful large sword used by Zonai, corrupted by Demon King's power. Gloom pulses through the circuits in the sword's hilt, releasing its uncontrollable power."_
+
+* Damage: 45
+* Abilities: Zonai Damage Up (+25)
+* Durability: 50 (_25 fuse durability_)
+
+## Seized Construct Spear
+`Weapon_Spear_200`
+
+_"A powerful spear used by Zonai, corrupted by Demon King's power. Gloom pulses through the circuits in the spear's hilt, releasing its uncontrollable power."_
+
+* Damage: 21
+* Abilities: Zonai Damage Up (+25)
+* Durability: 60 (_25 fuse durability_)
+
+## Seized Construct Shield
+`Weapon_Shield_200`
+
+_"A shield used by Zonai and made of Zonaite. Gloom has warped its once-shimmering golden material. It is very durable and draws on its stored energy to more efficiently use an attached Device."_
+
+* Guard: 70
+* Abilities: Zonai Efficiency Up
+* Durability: 40
+* Fuse damage: 15
+
+## Seized Construct Bow
+`Weapon_Bow_200`
+
+_"A Zonai bow that draws power from the gloom it has been corrupted with. It's so powerful it shoots piercing arrows, and so well designed it's also very durable."_
+
+* Damage: 45
+* Range: 40 (-5.0 arrow gravity)
+* Durability: 60
+* Fuse damage: 11
+
 
 
 
