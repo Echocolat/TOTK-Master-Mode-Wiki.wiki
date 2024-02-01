@@ -1,0 +1,6 @@
+- [[Home]]
+- [[Gameplay changes]]
+- [[New enemy tier]]
+- [[New weaponry (SPOILERS)]]
+- [[New mini bosses (SPOILERS)]]
+- [[Rumors]]
