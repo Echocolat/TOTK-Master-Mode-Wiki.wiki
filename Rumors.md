@@ -1,4 +1,4 @@
-The following are different rumors hinting at the location of some hidden content, notably mini bosses and an item. You can read them if you want to find to find them, but not necessarily see their stats or their exact location.
+The following are different rumors hinting at the location or existence of some hidden content, notably mini bosses and an item. You can read them if you want to find to find them, but not necessarily see their stats or their exact location.
 
 # Rumor: The anger of the Demon King
 
