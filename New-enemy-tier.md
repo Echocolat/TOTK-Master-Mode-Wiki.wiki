@@ -136,6 +136,24 @@ _"A crown-shaped horn with a band signifying the owner's power. Attach it to a w
 * Added time when cooked: 5:00
 * Sell price: 400 rupees
 
+## Seized Soldier Construct
+`Enemy_Zonau_Robot_Gold`
+
+_"A sophisticated variant of the combat construct now infused with the Demon King's power. Any of their attack is a deadly blow, their power being greatly increased thanks to the potent gloom flowing through their mechanical body. Other Constructs, still loyal to the Zonai, will treat them as enemies."_
+
+* Health: 1,620
+* Damage: 56 _gloom damage_ (80 with a melee weapon)
+* Drops: Seized Soldier Construct Horn, Zonai Charge, Large Zonai Charge, Diamond, Ruby, Sapphire, Topaz
+
+### Seized Soldier Construct Horn
+`Item_Enemy_908`
+
+_"This mechanical-looking horn can slice into anything like it's butter. Attach it to a weapon to incredibly increase attack power, or cook it with a critter to make an elixir."_
+
+* Fuse damage: 40
+* Fuse ability: Sharp, Zonai Damage Up
+* Sell price: 200 rupees
+
 
 
 
