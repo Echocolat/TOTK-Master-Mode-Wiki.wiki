@@ -66,6 +66,7 @@ This is a small option that completely revamps the Demon King's Army at the end 
 * Qw2#8979 (japanese)
 * chmoon_0 (korean)
 * yasashi_mh (german)
+* henkita (italian)
 
 ### Balancing, general ideas
 * YourDiamondDog
