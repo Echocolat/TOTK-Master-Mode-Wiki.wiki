@@ -4,6 +4,8 @@ The weapons used by Lynels in Tears of the Kingdom are rather underwhelming. It 
 
 We also decided to add a new tier to Zonaite weapons, because we considered they were a pretty bad successor to Ancient/Guardian weapons from Breath of the Wild. Those weapons were considered among the best in the entire game, but Zonaite weapons are... Rather bad. Hence our decision to add the Seized Construct weapons to match our new Seized Constructs and bring much needed good zonaite weapons.
 
+Finally, I personally dislike that Ganondorf uses the same weapons as his Phantoms. I decided to give him special variants of the Gloom weapons, stronger and with elemental powers. They will be available to buy at the Bargainer statues below each Triforce Spring, after finishing the game.
+
 # Lynel weapons
 
 ## Lynel Sword
@@ -136,6 +138,37 @@ _"A Zonai bow that draws power from the gloom it has been corrupted with. It's s
 * Durability: 60
 * Fuse damage: 11
 
+# Ganondorf new weapons (spoilers ahead!)
+
+## One handed weapon
+**Flaming Sword of the Demon King**
+`Weapon_sword_Ganondorf`
+
+_"This fiery sword absorbs its wielder's life, a mere cost for its tremendous power and its ability to ignite its targets. Said to be one of the Demon King's weapons."_
+
+* Damage: 52
+* Abilities: Infinite fire power, Gloom Toll, Sharp
+* Durability: 35 (_10 fuse durability_)
+
+## Two handed weapon
+**Frozen Club of the Demon King**
+`Weapon_Lsword_Ganondorf`
+
+_"An icy stick that absorbs its wielder's life, a mere cost for its terrifying strength and its ability to freeze its targets. Said to be one of the Demon King's weapons."_
+
+* Damage: 68
+* Abilities: Infinite ice power, Gloom Toll, Blunt, Shattering
+* Durability: 30 (_10 fuse durability_)
+
+## Spear
+**Thunder Spear of the Demon King**
+`Weapon_Spear_Ganondorf`
+
+_"A powerful spear that sucks its wielder's life, a mere cost for its piercing power and its ability to electrify its targets. Said to be one of the Demon King's weapons."_
+
+* Damage: 45
+* Abilities: Infinite electric power, Gloom Toll
+* Durability: 40 (_10 fuse durability_)
 
 
 
