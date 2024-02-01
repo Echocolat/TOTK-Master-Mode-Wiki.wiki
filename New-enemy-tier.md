@@ -154,6 +154,24 @@ _"This mechanical-looking horn can slice into anything like it's butter. Attach 
 * Fuse ability: Sharp, Zonai Damage Up
 * Sell price: 200 rupees
 
+## Seized Captain Construct
+`Enemy_Zonau_Golem_Gold`
+
+_"An elite Soldier Construct, strong enough to deserve its Captain title. Made by the Zonai with advanced techniques and magic. With no mind of their own, they make use of the Demon King's power without falling to his influence. Gloom has only served to enhance its already impressive endurance and combat prowess. They command the respect of the other Seized Constructs, but will engage Constructs still loyal to Zonai."_
+
+* Health: 2,400
+* Damage: 64 _gloom damage_ (86 with a melee weapon)
+* Drops: Seized Captain Construct Horn, Zonai Charge, Large Zonai Charge, Diamond, Ruby, Sapphire, Topaz
+
+### Seized Captain Construct Horn
+`Item_Enemy_909`
+
+_"A horn from the most dangerous mechanical being, extremely sharp. Attach it to a weapon to incredibly increase attack power, or cook it with a critter to make an elixir."_
+
+* Fuse damage: 55
+* Fuse ability: Sharp, Zonai Damage Up
+* Sell price: 300 rupees
+
 
 
 
