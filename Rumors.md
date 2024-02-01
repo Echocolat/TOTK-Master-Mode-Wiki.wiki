@@ -1,3 +1,5 @@
+The following are different rumors hinting at the location of some hidden content, notably mini bosses and an item. You can read them if you want to find to find them, but not necessarily see their stats or their exact location.
+
 # Rumor: The anger of the Demon King
 
 Rumors say an ancient item reeking the rage of the Demon King lies somewhere in the surrounding area of the Hyrule Castle. Said to hold enough power to kill most of living beings in one use.
