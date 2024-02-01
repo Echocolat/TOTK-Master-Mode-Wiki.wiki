@@ -4,6 +4,10 @@ The following are different rumors hinting at the location or existence of some 
 
 Rumors say an ancient item reeking the rage of the Demon King lies somewhere in the surrounding area of the Hyrule Castle. Said to hold enough power to kill most of living beings in one use.
 
-# Rumor: The ancient wars & Demon King's lieutenants
+# Rumor: Demon King's flying mount
+
+It is said that when he was not using his splendid black stallion, the Demon King used to mount a gigantic dragon-like creature to terrorize Hyrule's inhabitants. Rumors say that it is the common ancestor to all the other dragon-like creatures of this world, and that its elemental abilities could rival or even outshine the three great Dragons' powers. An immense threat that would have been reborn recently and may threaten recently found peace in the kingdom.
+
+# Rumor: Demon King's lieutenants
 
 It is said that during the Demon King short reign era, he was helped by terrifying beasts leading the battles, each one being the embodiment and the peak of his minions' species. Six in number, they helped him terrorizing and pillaging Hyrule, and rumors say that they still live in Hyrule, although in a dormant state, weakened and not at their peak form. However, they would stay formidable and dangerous foes, so powerful that the few brave souls who dared to try to defeat them never returned. 
