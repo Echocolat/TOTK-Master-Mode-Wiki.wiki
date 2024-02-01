@@ -3,6 +3,7 @@
 Breath of the Wild's Master Mode most emblematic addition was the golden enemy variants for Bokoblins, Moblins, Lizalfos and Lynels. Those were even stronger than their silver counterparts, and were by far the strongest and most dangerous non miniboss/boss enemies. Tears of the Kingdom Master Mode reintroduces them, with custom made material drops, and more stat edits than just health and damage output.
 
 ## Golden Bokoblin
+`Enemy_Bokoblin_Gold` / `Enemy_Bokoblin_Armor_Gold`
 
 _"This rare species of Bokoblin is a nuisance no more. They have been imbued with newfound physical strength, sharper wits, and a garish golden glow. Their piercing red eyes can see right through any camouflage, and their hides are hardened to all elements. The white patterns across their body surge with a small quantity of the Demon King's own power. Their sharp horn is their deadliest tool."_
 
@@ -11,6 +12,7 @@ _"This rare species of Bokoblin is a nuisance no more. They have been imbued wit
 * Drops: Golden Bokoblin Horn, Bokoblin Fang, Bokoblin Guts, Diamond, Ruby, Sapphire, Topaz
 
 ### Golden Bokoblin Horn
+`Item_Enemy_901`
 
 _"A brutal, five-pronged horn from the toughest variety of Bokoblin. Attach it to a weapon to incredibly increase attack power, or cook it with a critter to make an elixir."_
 
@@ -20,6 +22,7 @@ _"A brutal, five-pronged horn from the toughest variety of Bokoblin. Attach it t
 * Sell price: 175 rupees
 
 ## Golden Moblin
+`Enemy_Moriblin_Gold`
 
 _"It's said that Golden Moblins were once Silver Moblins struck by evil bolts of lightning, and now possess the greatest power of all the Moblins and resilliance against elemental attacks. These hulking brutes command the battlefield with their ceaceless aggression and surprising speed. The crushing horn atop their heads could strike down even a well-armored warrior in a single blow."_
 
@@ -28,6 +31,7 @@ _"It's said that Golden Moblins were once Silver Moblins struck by evil bolts of
 * Drops: Golden Moblin Horn, Moblin Fang, Moblin Guts, Diamond, Ruby, Sapphire, Topaz
 
 ### Golden Moblin Horn
+`Item_Enemy_902`
 
 _"A shining barbed horn, hard enough to crush just about anything. Attach it to a weapon to incredibly increase its attack power, or cook it with a critter to make an elixir."_
 
@@ -37,6 +41,7 @@ _"A shining barbed horn, hard enough to crush just about anything. Attach it to 
 * Sell price: 200 rupees
 
 ## Golden Lizalfos
+`Enemy_Lizalfos_Gold`
 
 _"These Lizalfos have been gilded by evil lightning to become the mightiest of all Lizalfos. Their golden scales protect them from elemental magic without diminishing their ability to blend into any environment. With agility and cunning far greater than their ilk, these relentless foes will chase down and skewer prey on their bladed horns."_
 
@@ -45,6 +50,7 @@ _"These Lizalfos have been gilded by evil lightning to become the mightiest of a
 * Drops: Golden Lizalfos Horn, Golden Lizalfos Tail, Lizalfos Talon, Diamond, Ruby, Sapphire, Topaz
 
 ### Golden Lizalfos Horn
+`Item_Enemy_903`
 
 _"A sleek horn sharp enough to cleave a waterfall. Attach it to a weapon to incredibly increase its attack power, or cook it with a critter to make an elixir."_
 
@@ -54,6 +60,7 @@ _"A sleek horn sharp enough to cleave a waterfall. Attach it to a weapon to incr
 * Sell price: 250 rupees
 
 ### Golden Lizalfos Tail
+`Item_Enemy_900`
 
 _"A tail covered with shimmering golden scales that reflect one's strength. Fuse it with a weapon to add a lashing, whiplike quality to attacks."_
 
@@ -61,6 +68,37 @@ _"A tail covered with shimmering golden scales that reflect one's strength. Fuse
 * Fuse ability: Whip-like attacks
 * Added time when cooked: 5:20 (+60% chances of critical)
 * Sell price: 150 rupees
+
+## Golden Lynel
+`Enemy_Lynel_Gold` / `Enemy_Lynel_Boss_Gold`
+
+_"The Demon King's dark magic has made this Lynel an unrivaled predator. Their strength is such that even the blessing of all the Great Fairies cannot protect you from a swift demise. Their piercing horn is the sharpest material in all of Hyrule and the crushing force of their blunt horn can shatter anything to splinters. Only the mightiest warriors stand a chance against these fiends, and those chances are still quite slim."_
+
+* Health: 10,000
+* Damage: 104 (130 with a melee weapon)
+* Drops: Golden Lynel Saber Horn, Golden Lynel Mace Horn, Lizalfos Talon, Diamond, Ruby, Sapphire, Topaz, Star Fragment
+
+### Golden Lynel Saber Horn
+`Item_Enemy_906`
+
+_"This gilded razor-sharp horn is unmatched in slashing power. Attach it to a weapon to incredibly increase its attack power. Cook it with a critter to make an elixir."_
+
+* Fuse damage: 85
+* Fuse ability: Sharp
+* Added time when cooked: 9:00
+* Sell price: 650 rupees
+
+### Golden Lynel Mace Horn
+`Item_Enemy_907`
+
+_"This glimmering horn is said to be the densest material in the world. Attach it to a weapon to incredibly increase its attack power. It’s also a precious elixir ingredient."_
+
+* Fuse damage: 78
+* Fuse ability: Blunt, Shattering
+* Added time when cooked: 9:00
+* Sell price: 650 rupees
+
+
 
 
 
