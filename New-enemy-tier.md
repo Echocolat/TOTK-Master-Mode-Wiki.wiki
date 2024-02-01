@@ -1,6 +1,8 @@
-## Introduction
+# Introduction
 
-Breath of the Wild's Master Mode most emblematic addition was the golden enemy variants for Bokoblins, Moblins, Lizalfos and Lynels. Those were even stronger than their silver counterparts, and were by far the strongest and most dangerous non miniboss/boss enemies. Tears of the Kingdom Master Mode reintroduces them, with custom made material drops, and more stat edits than just health and damage output.
+Breath of the Wild's Master Mode most emblematic addition was the golden enemy variants for Bokoblins, Moblins, Lizalfos and Lynels. Those were even stronger than their silver counterparts, and were by far the strongest and most dangerous non miniboss/boss enemies. Tears of the Kingdom Master Mode reintroduces them, with custom made material drops, and more stat edits than just health and damage output, as well as a new tier for each mini boss.
+
+# Non mini-boss enemies
 
 ## Golden Bokoblin
 `Enemy_Bokoblin_Gold` / `Enemy_Bokoblin_Armor_Gold`
@@ -172,7 +174,52 @@ _"A horn from the most dangerous mechanical being, extremely sharp. Attach it to
 * Fuse ability: Sharp, Zonai Damage Up
 * Sell price: 300 rupees
 
+# Mini-bosses
 
+## Demon Lord Gleeok
+`Enemy_Drake_Lord`
+
+_"This ancient three-headed monster with fire, lightning, and ice attributes is fabled to have fallen from the darkest crater of the Blood Moon. Unlike its lesser variants which appeared after the Upheaval, the Demon Lord Gleeok terrorized the Kingdom alongside the Demon King in an ancient war. Only one is known to exist in this world, and it shall remain a blight upon Hyrule until a hero of unparalleled strength can banish it."_
+
+* Health: 21,000
+* Damage: 100
+* Drops: ???, Burning Demonic Gleeok Horn, Freezing Demonic Gleeok Horn, Shocking Demonic Gleeok Horn, Gleeok Wing, Gleeok Guts, Diamond, Ruby, Sapphire, Topaz, Star Fragment
+
+### ???
+`Weapon_Lsword_666`
+
+_"???"_
+
+* Damage: ???
+* Abilities: ???
+* Durability: ???
+
+### Burning Demonic Gleeok Horn
+`Item_Enemy_910`
+
+_"A massive, fire-imbued horn of a Demon Lord Gleeok. Its burning power outclasses even the great dragon Dinraal. Attach it to a weapon to vastly increase its attack power."_
+
+* Fuse damage: 100
+* Fuse ability: Infinite fire power, Rod-like behavior
+* Sell price: 1,000 rupees
+
+### Freezing Demonic Gleeok Horn
+`Item_Enemy_911`
+
+_"A massive, ice-imbued horn of a Demon Lord Gleeok. Its freezing power outclasses even the great dragon Naydra. Attach it to a weapon to vastly increase its attack power."_
+
+* Fuse damage: 100
+* Fuse ability: Infinite ice power, Rod-like behavior
+* Sell price: 1,000 rupees
+
+### Shocking Demonic Gleeok Horn
+`Item_Enemy_912`
+
+_"A massive, lightning-imbued horn of a Demon Lord Gleeok. Its shocking power outclasses even the great dragon Farosh. Attach it to a weapon to vastly increase its attack power."_
+
+* Fuse damage: 100
+* Fuse ability: Infinite electric power, Rod-like behavior
+* Sell price: 1,000 rupees
 
 
 
