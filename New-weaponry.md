@@ -141,7 +141,7 @@ _"A Zonai bow that draws power from the gloom it has been corrupted with. It's s
 # Ganondorf new weapons (spoilers ahead!)
 
 ## One handed weapon
-**Flaming Sword of the Demon King**
+**Flaming Sword of the Demon King**  
 `Weapon_sword_Ganondorf`
 
 _"This fiery sword absorbs its wielder's life, a mere cost for its tremendous power and its ability to ignite its targets. Said to be one of the Demon King's weapons."_
@@ -151,7 +151,7 @@ _"This fiery sword absorbs its wielder's life, a mere cost for its tremendous po
 * Durability: 35 (_10 fuse durability_)
 
 ## Two handed weapon
-**Frozen Club of the Demon King**
+**Frozen Club of the Demon King**  
 `Weapon_Lsword_Ganondorf`
 
 _"An icy stick that absorbs its wielder's life, a mere cost for its terrifying strength and its ability to freeze its targets. Said to be one of the Demon King's weapons."_
@@ -161,7 +161,7 @@ _"An icy stick that absorbs its wielder's life, a mere cost for its terrifying s
 * Durability: 30 (_10 fuse durability_)
 
 ## Spear
-**Thunder Spear of the Demon King**
+**Thunder Spear of the Demon King**  
 `Weapon_Spear_Ganondorf`
 
 _"A powerful spear that sucks its wielder's life, a mere cost for its piercing power and its ability to electrify its targets. Said to be one of the Demon King's weapons."_
