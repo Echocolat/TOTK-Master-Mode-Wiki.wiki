@@ -76,7 +76,7 @@ _"The Demon King's dark magic has made this Lynel an unrivaled predator. Their s
 
 * Health: 10,000
 * Damage: 104 (130 with a melee weapon)
-* Drops: Golden Lynel Saber Horn, Golden Lynel Mace Horn, Lizalfos Talon, Diamond, Ruby, Sapphire, Topaz, Star Fragment
+* Drops: Golden Lynel Saber Horn, Golden Lynel Mace Horn, Lynel Guts, Diamond, Ruby, Sapphire, Topaz, Star Fragment
 
 ### Golden Lynel Saber Horn
 `Item_Enemy_906`
@@ -98,7 +98,24 @@ _"This glimmering horn is said to be the densest material in the world. Attach i
 * Added time when cooked: 9:00
 * Sell price: 650 rupees
 
+## Golden Horriblin
+`Enemy_Horablin_Gold`
 
+_"The mighiest of the cave masters. The white marking on their golden hides contains the overwhelming magic power of the Demon King. Their bulky muscles grant them superior speed even when clinging to walls and ceilings as well as the stamina to attack without tiring. The raw strength of their horns easily outclasses all other Horriblins."_
+
+* Health: 1,840
+* Damage: 50 (76 with a melee weapon)
+* Drops: Golden Horriblin Horn, Horriblin Claw, Horriblin Guts, Diamond, Ruby, Sapphire, Topaz
+
+### Golden Horriblin Horn
+`Item_Enemy_904`
+
+_"A grizzly-looking horn able to split solid bedrock. Attach it to a weapon to incredibly increase its attack power, or cook it with a critter to make an elixir."_
+
+* Fuse damage: 62
+* Fuse ability: Blunt, Shattering
+* Added time when cooked: 4:00
+* Sell price: 300 rupees
 
 
 
