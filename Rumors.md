@@ -24,6 +24,10 @@ It is said that somewhere on the land of Hyrule lies a gigantic rock-like monste
 
 Rumors say that all Froxes originate from one single motherly being, that would continue giving birth to more of these giant frox-like beasts. She's said to still await the Hero of the Land's venue, who reportedly slained some of her children. Her surprising agility considering her size would make her a formidable foe, should anyone dare approach her.
 
+# Rumor: The Giant King's heir
+
+This enormous beast is said to be living where its father once sat, at one of the peaks of the Depths. Although its laziness is reportedly enough to ignore the sound of Faron's most powerful thunderstorms, disturbing this beast in his sleep could very well seal the fate of the unfortunate visitor. Its horn is said to be harder than diamonds themselves.
+
 # Rumor: Demon King's lieutenants
 
 It is said that during the Demon King short reign era, he was helped by terrifying beasts leading the battles, each one being the embodiment and the peak of his minions' species. Six in number, they helped him terrorizing and pillaging Hyrule, and rumors say that they still live in Hyrule, although in a dormant state, weakened and not at their peak form. However, they would stay formidable and dangerous foes, so powerful that the few brave souls who dared to try to defeat them never returned. 
