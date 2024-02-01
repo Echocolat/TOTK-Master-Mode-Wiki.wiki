@@ -1,3 +1,5 @@
+The following is a list of all new mini-bosses in Master Mode. **Spoilers ahead!**
+
 # Mini-bosses
 
 ## Demon Lord Gleeok
