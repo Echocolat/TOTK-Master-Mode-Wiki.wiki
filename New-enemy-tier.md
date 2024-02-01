@@ -221,6 +221,23 @@ _"A massive, lightning-imbued horn of a Demon Lord Gleeok. Its shocking power ou
 * Fuse ability: Infinite electric power, Rod-like behavior
 * Sell price: 1,000 rupees
 
+## Seized Flux Construct
+`Enemy_Zonau_BlockMaster_Gold`
+
+_"A construct composed of interconnected blocks, made by the Zonai but now ensnared by the Demon King. The last remaining model of an experimental Construct build that was decommissioned due to its erratic behavior and instability. The gloom covering its body deflects Zonai magic. To provide sufficient energy to its gigantic form, streams of gloom churn through its core."_
+
+* Health: 3,500
+* Damage: 65 _gloom damage_
+* Drops: Seized Flux Construct Core, Large Zonai Charge, Big Battery
+
+### Seized Flux Construct Core
+`Item_Enemy_913`
+
+* Fuse damage: 60
+* Fuse ability: Blunt, Shattering, Zonai Damage Up
+
+
+
 
 
 
