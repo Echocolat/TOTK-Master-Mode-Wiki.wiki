@@ -6,7 +6,7 @@ Rumors say an ancient item reeking the rage of the Demon King lies somewhere in 
 
 # Rumor: Demon King's flying mount
 
-It is said that when he was not using his splendid black stallion, the Demon King used to mount a gigantic dragon-like creature to terrorize Hyrule's inhabitants. Rumors say that it is the common ancestor to all the other dragon-like creatures of this world, and that its elemental abilities could rival or even outshine the three great Dragons' powers. An immense threat that would have been reborn recently and may threaten recently found peace in the kingdom.
+It is said that when he was not using his splendid black stallion, the Demon King used to mount a gigantic dragon-like creature to terrorize Hyrule's inhabitants. Rumors say that it is the common ancestor to all the other dragon-like creatures of this world, and that its elemental abilities could rival or even outshine the three great Dragons' powers. An immense threat that would have been reborn recently and may threaten newfound peace in the kingdom.
 
 # Rumor: Experimental Zonai build
 
