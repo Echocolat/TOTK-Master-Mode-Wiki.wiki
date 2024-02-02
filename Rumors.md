@@ -22,7 +22,7 @@ It is said that somewhere on the land of Hyrule lies a gigantic rock-like monste
 
 # Rumor: The millenial matriarch
 
-Rumors say that all Froxes originate from one single motherly being, that would continue giving birth to more of these giant frox-like beasts. She's said to still await the Hero of the Land's venue, who reportedly slained some of her children. Her surprising agility considering her size would make her a formidable foe, should anyone dare approach her.
+Rumors say that all Froxes originate from one single motherly being, that would continue giving birth to more of these giant frog-like beasts. She's said to still await the Hero of the Wilds' venue, who reportedly slained some of her children. Her surprising agility considering her size would make her a formidable foe, should anyone dare approach her.
 
 # Rumor: The Giant King's heir
 
