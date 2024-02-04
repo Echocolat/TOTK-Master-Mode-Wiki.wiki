@@ -27,6 +27,8 @@ The Master Mode mod for Tears of the Kingdom is an mod project aiming to introdu
 * chmoon_0 (korean)
 * yasashi_mh (german)
 * henkita (italian)
+* gloriavankuik (dutch)
+* xinluochenjiang (chinese)
 
 ### Balancing, general ideas
 * YourDiamondDog
